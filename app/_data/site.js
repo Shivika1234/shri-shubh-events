@@ -17,7 +17,7 @@ export const site = {
   address: "Behind Jail Road, Royal City, Vidisha",
   mapQuery: "Kusum Devi Marriage Garden",
   hours: "Open daily · 24 hours",
-  established: "Serving families since 2009",
+  established: "Serving families since 2014",
 };
 
 // A few reliable, elegant photos used across the site. Replace the URLs with
@@ -36,6 +36,8 @@ export const images = {
     "https://images.unsplash.com/photo-1513625047154-f390b1b0df20?auto=format&fit=crop&w=1200&q=80", // fairy-light evening
   garden:
     "https://images.unsplash.com/photo-1610425303802-f09737e52e28?auto=format&fit=crop&w=1200&q=80", // open garden dining setup
+  tradition:
+    "https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=1200&q=80", // traditional Indian wedding — mehndi & gold jewellery
   foodSpread:
     "https://images.unsplash.com/photo-1588644525273-f37b60d78512?auto=format&fit=crop&w=1200&q=80", // Indian catering spread
   thali:
@@ -114,6 +116,7 @@ export const services = [
   {
     icon: "palette",
     title: "Theme Decoration",
+    href: "/decorations", // home-page card links straight to the decorations page
     text: "From royal Rajwada themes to floral fantasies — our designers craft a setting that matches your dream.",
     points: [
       "Custom stage & mandap",
@@ -931,62 +934,12 @@ export const themes = {
 };
 
 // ---------------------------------------------------------------------------
-// Menu & pricing  (per-plate, veg) — owner can edit numbers freely
-// ---------------------------------------------------------------------------
-export const menuPackages = [
-  {
-    name: "Silver Package",
-    price: "₹450",
-    per: "per plate",
-    popular: false,
-    includes: [
-      "2 Welcome Starters",
-      "2 Sabzi + Dal",
-      "Rice & Jeera Rice",
-      "Roti / Puri (unlimited)",
-      "Raita & Salad",
-      "1 Sweet + Ice Cream",
-      "Papad & Pickle",
-    ],
-  },
-  {
-    name: "Gold Package",
-    price: "₹650",
-    per: "per plate",
-    popular: true,
-    includes: [
-      "1 Welcome Drink",
-      "4 Assorted Starters",
-      "1 Live Chaat Counter",
-      "3 Sabzi + Dal Makhani",
-      "Pulao, Rice & Roti/Naan",
-      "Pasta / Noodles Counter",
-      "2 Sweets + Ice Cream",
-      "Raita, Salad, Papad",
-    ],
-  },
-  {
-    name: "Platinum Package",
-    price: "₹950",
-    per: "per plate",
-    popular: false,
-    includes: [
-      "2 Welcome Drinks",
-      "6 Premium Starters",
-      "2 Live Counters (Chaat + South Indian)",
-      "4 Sabzi + Paneer Specials + Dal",
-      "Dum Biryani, Pulao, Rice",
-      "Assorted Breads",
-      "Continental / Tandoor Counter",
-      "3 Sweets + 2 Ice Creams + Pan",
-    ],
-  },
-];
 
 // Subzi corner, grouped by type (shown as its own section on the Menu page).
 export const menuSubzi = [
   {
     title: "Paneer Vegetables",
+    img: u("1631452180519-c014fe946bc7", 700), // paneer butter masala in copper kadai
     items: [
       "Matar Paneer",
       "Shahi Paneer",
@@ -1007,6 +960,7 @@ export const menuSubzi = [
   },
   {
     title: "Aloo & Potato Vegetables",
+    img: u("1585937421612-70a008356fbe", 700), // rich veg curry served with rice
     items: [
       "Aloo Tomato",
       "Aloo Chole",
@@ -1022,6 +976,7 @@ export const menuSubzi = [
   },
   {
     title: "Other Vegetables",
+    img: u("1604908176997-125f25cc6f3d", 700), // mixed vegetable bowl
     items: [
       "Methi Matar Malai",
       "Methi Aloo Palak",
@@ -1034,6 +989,7 @@ export const menuSubzi = [
   },
   {
     title: "Raita & Dal",
+    img: u("1589778655375-3e622a9fc91c", 700), // full veg thali with dal
     items: [
       "Raita",
       "Dal",
@@ -1047,6 +1003,7 @@ export const menuSubzi = [
 export const menuCorners = [
   {
     title: "Chatpata & Snacks Corner",
+    img: "/images/chatpata-snacks.jpg", // owner photo — dosa, idli, vada & chutney
     items: [
       "Khasta Phulka Aloo Chaat",
       "Aloo Tikki",
@@ -1072,6 +1029,7 @@ export const menuCorners = [
   },
   {
     title: "Nashta (Breakfast Corner)",
+    img: u("1601050690597-df0568f70950", 700), // crisp samosas
     items: [
       "Samosa",
       "Kachori",
@@ -1101,6 +1059,7 @@ export const menuCorners = [
   },
   {
     title: "Chole & Punjabi Special",
+    img: u("1626132647523-66f5bf380027", 700), // spicy curry served with pav
     items: [
       "Chole Bhature",
       "Chole Kulche",
@@ -1143,6 +1102,7 @@ export const menuSweets = [
   },
   {
     title: "Laddus",
+    img: "/images/laddu.jpg", // owner photo — boondi laddus with diya
     items: [
       "Atta Besan Ke Laddu",
       "Boondi Ke Laddu",
@@ -1161,6 +1121,7 @@ export const menuSweets = [
   },
   {
     title: "Milk-Based Sweets",
+    img: u("1666190092159-3171cf0fbb12", 700), // gulab jamun
     items: [
       "Gajar Rabdi",
       "Rabdi",
@@ -1239,7 +1200,7 @@ export const gallery = [
 ];
 
 export const stats = [
-  { num: "15+", label: "Years of Service" },
+  { num: "12+", label: "Years of Service" },
   { num: "1200+", label: "Events Hosted" },
   { num: "1000+", label: "Guest Capacity" },
   { num: "100%", label: "Pure Veg Kitchen" },

@@ -1,7 +1,7 @@
 import Banner from "../components/Banner";
-import Reveal from "../components/Reveal";
 import CTA from "../components/CTA";
-import { images, menuPackages, menuSubzi, menuCorners, menuSweets } from "../_data/site";
+import MenuColumns from "../components/MenuColumns";
+import { images, menuSubzi, menuCorners, menuSweets } from "../_data/site";
 
 export const metadata = {
   title: "Menu & Pricing · Shri Shubh Events & Catering",
@@ -14,43 +14,26 @@ export default function Menu() {
     <>
       <Banner title="Menu & Pricing" crumb="Menu & Pricing" image={images.thali} />
 
-      {/* Packages */}
+      {/* Pricing — tailored to each booking */}
       <section className="section">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Catering Packages</span>
-            <h2>Feasts for Every Budget</h2>
+            <span className="eyebrow">Pricing</span>
+            <h2>Tailored to Your Celebration</h2>
             <div className="ornament"><span>✦</span></div>
             <p>
-              Pure-vegetarian packages priced per plate. Every package is fully
-              customisable — mix, match and add live counters to suit your event.
+              We don't believe in one-size-fits-all packages. Your menu and
+              pricing are shaped around the scale of your booking — guest count,
+              dishes, live counters and the occasion — so you only pay for what
+              makes your day special. Share your plans and we'll prepare a
+              customised quote.
             </p>
           </div>
-          <div className="pkg-grid">
-            {menuPackages.map((p, i) => (
-              <Reveal key={p.name} className={`pkg ${p.popular ? "popular" : ""}`} style={{ transitionDelay: `${i * 70}ms` }}>
-                <div className="pkg-head">
-                  {p.popular && <div className="ribbon">Popular</div>}
-                  <h3>{p.name}</h3>
-                  <div className="price">{p.price}</div>
-                  <div className="per">{p.per}</div>
-                </div>
-                <div className="pkg-body">
-                  <ul>
-                    {p.includes.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="pkg-foot">
-                  <a href="/contact" className={`btn ${p.popular ? "btn-gold" : "btn-maroon"}`}>Enquire Now</a>
-                </div>
-              </Reveal>
-            ))}
+          <div style={{ textAlign: "center" }}>
+            <a href="/contact" className="btn btn-gold">Request a Quote</a>
           </div>
           <p className="note">
-            ✦ Prices are indicative and may vary with guest count, menu choices
-            and season. Jain &amp; customised menus available on request. ✦
+            ✦ Pure-vegetarian only · Jain &amp; fully customised menus available on request. ✦
           </p>
         </div>
       </section>
@@ -64,18 +47,7 @@ export default function Menu() {
             <div className="ornament"><span>✦</span></div>
             <p>A wide spread of paneer, aloo and seasonal vegetables with dals and raita — all pure-vegetarian.</p>
           </div>
-          <div className="menu-cols">
-            {menuSubzi.map((sec) => (
-              <div key={sec.title} className="menu-block">
-                <h3>{sec.title}</h3>
-                <ul>
-                  {sec.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <MenuColumns sections={menuSubzi} />
         </div>
       </section>
 
@@ -88,18 +60,7 @@ export default function Menu() {
             <div className="ornament"><span>✦</span></div>
             <p>Live chaat and snack counters, breakfast favourites, fresh breads and our signature Dal Baati — all pure-vegetarian.</p>
           </div>
-          <div className="menu-cols">
-            {menuCorners.map((sec) => (
-              <div key={sec.title} className="menu-block">
-                <h3>{sec.title}</h3>
-                <ul>
-                  {sec.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <MenuColumns sections={menuCorners} />
         </div>
       </section>
 
@@ -112,18 +73,7 @@ export default function Menu() {
             <div className="ornament"><span>✦</span></div>
             <p>Freshly prepared halwas, laddus, barfis and classic milk sweets — all pure-vegetarian.</p>
           </div>
-          <div className="menu-cols">
-            {menuSweets.map((sec) => (
-              <div key={sec.title} className="menu-block">
-                <h3>{sec.title}</h3>
-                <ul>
-                  {sec.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <MenuColumns sections={menuSweets} />
         </div>
       </section>
 

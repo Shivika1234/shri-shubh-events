@@ -98,7 +98,7 @@ export default function Home() {
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
                 <span className="card-cta">Learn More →</span>
-                <Link href="/services" className="card-link" aria-label={`Learn more about ${s.title}`} />
+                <Link href={s.href || "/services"} className="card-link" aria-label={`Learn more about ${s.title}`} />
               </Reveal>
             ))}
           </div>

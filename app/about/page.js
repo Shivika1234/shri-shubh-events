@@ -25,7 +25,7 @@ export default function About() {
       <section className="section">
         <div className="container split">
           <Reveal className="split-media">
-            <img src={images.garden} alt="Our lush marriage garden" />
+            <img src={images.tradition} alt="A traditional Indian wedding celebration" />
             <span className="frame" />
           </Reveal>
           <Reveal className="split-body">
