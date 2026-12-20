@@ -53,13 +53,6 @@ export default function Contact() {
                   </span>
                 </li>
                 <li>
-                  <span className="ic"><Icon name="mail" /></span>
-                  <span>
-                    <strong>Email</strong>
-                    <span><a href={`mailto:${site.email}`}>{site.email}</a></span>
-                  </span>
-                </li>
-                <li>
                   <span className="ic"><Icon name="pin" /></span>
                   <span>
                     <strong>Visit the Garden</strong>

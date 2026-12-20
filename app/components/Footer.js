@@ -32,7 +32,6 @@ export default function Footer() {
             <ul>
               <li><span className="f-ic"><Icon name="phone" size={15} /></span> <a href={`tel:${site.phonePrimary.replace(/\s/g, "")}`}>{site.phonePrimary}</a></li>
               <li><span className="f-ic"><Icon name="phone" size={15} /></span> <a href={`tel:${site.phoneSecondary.replace(/\s/g, "")}`}>{site.phoneSecondary}</a></li>
-              <li><span className="f-ic"><Icon name="mail" size={15} /></span> <a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><span className="f-ic"><Icon name="pin" size={15} /></span> {site.address}</li>
               <li><span className="f-ic"><Icon name="clock" size={15} /></span> {site.hours}</li>
             </ul>

@@ -1,12 +1,12 @@
 import Banner from "../components/Banner";
 import Reveal from "../components/Reveal";
 import CTA from "../components/CTA";
-import { images, menuPackages, menuSections } from "../_data/site";
+import { images, menuPackages, menuSubzi, menuCorners, menuSweets } from "../_data/site";
 
 export const metadata = {
   title: "Menu & Pricing · Shri Shubh Events & Catering",
   description:
-    "Pure-vegetarian catering packages and full menu — starters, live counters, main course, breads, rice and desserts, with per-plate pricing.",
+    "Pure-vegetarian catering packages and full menu — subzi corner, chaat & snack corners, breakfast, breads, Dal Baati specials, beverages and a full sweets menu, with per-plate pricing.",
 };
 
 export default function Menu() {
@@ -55,17 +55,65 @@ export default function Menu() {
         </div>
       </section>
 
-      {/* Full menu */}
+      {/* Subzi Corner */}
       <section className="section bg-cream2">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Our Full Menu</span>
-            <h2>A Taste of What We Serve</h2>
+            <span className="eyebrow">Subzi Corner</span>
+            <h2>A Vegetable for Every Taste</h2>
             <div className="ornament"><span>✦</span></div>
-            <p>A selection from our kitchen — the final menu is curated with you.</p>
+            <p>A wide spread of paneer, aloo and seasonal vegetables with dals and raita — all pure-vegetarian.</p>
           </div>
           <div className="menu-cols">
-            {menuSections.map((sec) => (
+            {menuSubzi.map((sec) => (
+              <div key={sec.title} className="menu-block">
+                <h3>{sec.title}</h3>
+                <ul>
+                  {sec.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Chaat, Corners & Specials */}
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">More From Our Kitchen</span>
+            <h2>Chaat, Corners &amp; Specials</h2>
+            <div className="ornament"><span>✦</span></div>
+            <p>Live chaat and snack counters, breakfast favourites, fresh breads and our signature Dal Baati — all pure-vegetarian.</p>
+          </div>
+          <div className="menu-cols">
+            {menuCorners.map((sec) => (
+              <div key={sec.title} className="menu-block">
+                <h3>{sec.title}</h3>
+                <ul>
+                  {sec.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Sweets */}
+      <section className="section bg-cream2">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Sweets &amp; Desserts</span>
+            <h2>A Sweet Ending to Every Feast</h2>
+            <div className="ornament"><span>✦</span></div>
+            <p>Freshly prepared halwas, laddus, barfis and classic milk sweets — all pure-vegetarian.</p>
+          </div>
+          <div className="menu-cols">
+            {menuSweets.map((sec) => (
               <div key={sec.title} className="menu-block">
                 <h3>{sec.title}</h3>
                 <ul>
